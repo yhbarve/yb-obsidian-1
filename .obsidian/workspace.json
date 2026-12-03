@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0b6b1c05113dd33d",
+            "id": "58f82bae8adba78c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/Misc/Ved Dec 2026 Flight Details.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Ved Dec 2026 Flight Details"
+              "title": "New tab"
             }
           }
         ]
@@ -212,10 +208,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0b6b1c05113dd33d",
+  "active": "58f82bae8adba78c",
   "lastOpenFiles": [
-    "Reading/Non-Technical/Books Wishlist.md",
     "Notes/Misc/Ved Dec 2026 Flight Details.md",
+    "Reading/Non-Technical/Books Wishlist.md",
     "Notes/Misc",
     "Reading/Technical/Tech Blogs.md",
     "TUF/Gameshow/Wikipedia Connect.md",

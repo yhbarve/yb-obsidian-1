@@ -11,10 +11,14 @@
             "id": "58f82bae8adba78c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Notes/YouTube/World Building.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "World Building"
             }
           }
         ]
@@ -210,6 +214,7 @@
   },
   "active": "58f82bae8adba78c",
   "lastOpenFiles": [
+    "Notes/YouTube/World Building.md",
     "Notes/Misc/Ved Dec 2026 Flight Details.md",
     "Reading/Non-Technical/Books Wishlist.md",
     "Notes/Misc",
@@ -245,7 +250,6 @@
     "Uni/Spring 2026/CS398/Slides/12 Security/Security Examples 02.md",
     "Uni/Spring 2026/CS398/Slides/12 Security/Security Examples 01.md",
     "Uni/Spring 2026/CS398/Slides/11 Performance/Performance Examples 02.md",
-    "Uni/Spring 2026/CS398/Slides/11 Performance/Performance Examples 01.md",
     "Screenshot 2026-07-27 at 17.11.32.png",
     "Uni/Spring 2026/CS459/Assignments/CS459 A3/A3-Materials/Q6/venv/lib/python3.14/site-packages/networkx/drawing/tests/baseline/test_house_with_colors.png",
     "Uni/Spring 2026/CS459/Assignments/CS459 A3/A3-Materials/Q6/venv/lib/python3.14/site-packages/networkx/drawing/tests/baseline/test_display_shortest_path.png",

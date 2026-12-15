@@ -10,3 +10,5 @@
 - https://www.minwookshin.com/
 - https://jiahuiyu.com/
 - https://jihoonsuh.com/
+- https://ohmyscript.com/
+- https://jay.tel/
